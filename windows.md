@@ -159,6 +159,7 @@ With those compatibility things out of the way, you're ready to start the system
     code --install-extension GraphQL.vscode-graphql-syntax
     code --install-extension mattpocock.ts-error-translator
     code --install-extension meganrogge.template-string-converter
+    code --install-extension ms-vsliveshare.vsliveshare
     code --install-extension styled-components.vscode-styled-components
     code --install-extension stylelint.vscode-stylelint
     code --install-extension sysoev.vscode-open-in-github
